@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Convocloud Chat</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qs/6.11.2/qs.min.js"></script>
+
+<script defer src="js/main.js"></script>
+
+</head>
+
+<body>
+
+<nav class="top-nav">
+<h2>☁ Convocloud</h2>
+<a href="index.html" style="color:white">Leave</a>
+</nav>
+
+<div class="chat-layout">
+
+<div class="chat-sidebar">
+
+<h3>Room</h3>
+<p id="room-name"></p>
+
+<h3>Users</h3>
+<ul id="users"></ul>
+
+</div>
+
+<div class="chat-main">
+
+<div id="chat-messages"></div>
+
+<div class="typing" id="typing">
+<span id="typing-user"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+</div>
+
+</div>
+
+</div>
+
+<div class="message-bar">
+
+<form id="chat-form">
+
+<input id="msg" placeholder="Enter message" required autocomplete="off"/>
+
+<input type="file" id="file-input">
+
+<button class="btn">Send</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

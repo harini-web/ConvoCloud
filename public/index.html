@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+<title>Convocloud</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="top-nav">
+<h2>☁ Convocloud</h2>
+</nav>
+
+<div class="main-container">
+
+<div class="left-section">
+
+<img src="convo.jpg" class="home-img">
+
+<h1>Real-time Cloud Chat</h1>
+
+<p>Create a room and invite friends</p>
+
+<input id="room-code" placeholder="Room Code">
+
+<div class="btn-group">
+
+<button class="btn" onclick="generateCode()">
+Generate Code
+</button>
+
+<button class="btn" onclick="copyCode()">
+Copy Code
+</button>
+
+</div>
+
+</div>
+
+<div class="right-section">
+
+<form action="chat.html" class="join-form">
+
+<label>Username</label>
+<input type="text" name="username" required>
+
+<label>Room Code</label>
+<input type="text" name="room" id="room-input" required>
+
+<button class="btn">Join Chat</button>
+
+</form>
+
+</div>
+
+</div>
+
+<footer class="bottom-nav">
+Convocloud © 2026
+</footer>
+
+<script>
+
+function generateCode(){
+
+const code=Math.random().toString(36).substring(2,7).toUpperCase()
+
+document.getElementById("room-code").value=code
+document.getElementById("room-input").value=code
+
+}
+
+function copyCode(){
+
+const code=document.getElementById("room-code")
+
+code.select()
+
+document.execCommand("copy")
+
+alert("Code copied")
+
+}
+
+</script>
+
+</body>
+</html>
